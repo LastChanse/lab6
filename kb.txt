@@ -1,0 +1,3 @@
+t low => v low
+t medium => v medium
+t high => v high
