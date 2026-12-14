@@ -1,0 +1,8 @@
+t 22 low 0 10 20 medium 10 20 30 high 20 30 50
+v 0 low 0 200 400 medium 200 400 600 high 400 600 1000
+
+
+temperature 22 cold 0 10 25 warm 15 25 40 hot 30 50 50
+humidity 65 dry 0 20 50 normal 30 60 85 wet 60 100 100
+speed 0 slow 0 200 500 medium 300 500 750 fast 600 1000 1000
+fan 0 low 0 25 60 high 50 100 100

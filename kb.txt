@@ -1,3 +1,8 @@
-t low => v low
-t medium => v medium
-t high => v high
+temperature cold => speed slow
+temperature warm => speed medium
+temperature hot => speed fast
+humidity wet => speed medium
+temperature hot => fan high
+temperature cold => fan low
+humidity wet => fan high
+humidity dry => fan low
